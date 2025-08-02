@@ -1,5 +1,3 @@
-import "./App.css";
-
 const sendEventToContentScript = async (direction: "top" | "bottom") => {
   try {
     // Get the active tab
@@ -39,9 +37,9 @@ const sendEventToContentScript = async (direction: "top" | "bottom") => {
 
 function App() {
   return (
-    <>
+    <div className="content-center p-10 size-dvh inline-flex flex-col items-center justify-center">
       <img src="/logo.svg" alt="logo" className="w-40 mb-8" />
-      <div className="flex flex-col gap-2">
+      <div className="inline-flex flex-col gap-2">
         <button onClick={() => sendEventToContentScript("top")}>
           Show Top
         </button>
@@ -49,7 +47,7 @@ function App() {
           Show Bottom
         </button>
       </div>
-    </>
+    </div>
   );
 }
 
